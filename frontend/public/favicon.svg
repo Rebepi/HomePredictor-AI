@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="hpBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="55%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="hpGlow" x1="16" y1="16" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#hpBg)"/>
+  <path d="M16 30.5L32 17L48 30.5" stroke="url(#hpGlow)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21 28.5V45.5C21 46.9 22.1 48 23.5 48H40.5C41.9 48 43 46.9 43 45.5V28.5" stroke="url(#hpGlow)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25.5 40.5L30.2 35.8L34 38.8L39.5 32.5" stroke="#34d399" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="39.5" cy="32.5" r="2.6" fill="#6ee7b7"/>
+</svg>
